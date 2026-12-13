@@ -1,12 +1,12 @@
 {
-  "version": "0.8v",
+  "version": "0.9v",
   "revision": "선택지와 대화창 수정판",
-  "fileName": "Super_Hero_Sakusen_Korean_0.8v_Dialogue_Patch.zip",
-  "bytes": 77973942,
-  "sha256": "d65c18248c3aa83438029db822c5e91312346812a21ab7fd874f56fdfdb5dd34",
-  "download": "https://github.com/nyangpunch123/super-hero-sakusen-korean-patch/releases/download/v0.8.1/Super_Hero_Sakusen_Korean_0.8v_Dialogue_Patch.zip",
+  "fileName": "Super_Hero_Sakusen_Korean_0.9v_Dialogue_Patch.zip",
+  "bytes": 77973943,
+  "sha256": "b60f3937c572ecb795c734f10f2d33cd3ba712ae3bcf6fe407c5d488cb5387b7",
+  "download": "https://github.com/nyangpunch123/super-hero-sakusen-korean-patch/releases/download/v0.9.0/Super_Hero_Sakusen_Korean_0.9v_Dialogue_Patch.zip",
   "reports": "https://super-hero-sakusen-ko-b37.robustbread256.chatgpt.site/#reports",
-  "tag": "v0.8.1",
+  "tag": "v0.9.0",
   "date": "2026-12-13",
   "track1_sha256": "891c9505b25d9568995dece672cba1f096f3d17f1934a170b8e56dfb612d3195"
 }

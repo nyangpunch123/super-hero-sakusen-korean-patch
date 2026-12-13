@@ -1,12 +1,12 @@
-# 슈퍼 히어로 작전 한글 패치 0.8v
+# 슈퍼 히어로 작전 한글 패치 0.9v
 
 - [배포 페이지](https://nyangpunch123.github.io/super-hero-sakusen-korean-patch/)
-- [패치 ZIP](https://github.com/nyangpunch123/super-hero-sakusen-korean-patch/releases/download/v0.8.1/Super_Hero_Sakusen_Korean_0.8v_Dialogue_Patch.zip)
+- [패치 ZIP](https://github.com/nyangpunch123/super-hero-sakusen-korean-patch/releases/download/v0.9.0/Super_Hero_Sakusen_Korean_0.9v_Dialogue_Patch.zip)
 - [로그인 없는 오류·오탈자 제보](https://super-hero-sakusen-ko-b37.robustbread256.chatgpt.site/#reports)
 
 **2026.12.13 선택지와 대화창 수정판**
 
-기존 0.8v 수정 내용을 모두 포함합니다. 일본판 원본(SLPS-01776)에 최신 패치만 한 번 적용하세요. [적용 안내](readme-08-dialogue.txt)
+이전 버전의 수정 내용을 모두 포함합니다. 일본판 원본(SLPS-01776)에 최신 패치만 한 번 적용하세요. [적용 안내](readme-09-dialogue.txt)
 
 선택지의 줄바꿈 62곳과 커서 여백 35곳, 화자 표시가 어긋난 대화 77건을 고쳤습니다.
 
@@ -17,9 +17,9 @@
 
 ## 패치 파일 확인
 
-- 파일명　`Super_Hero_Sakusen_Korean_0.8v_Dialogue_Patch.zip`
-- 크기　77,973,942 bytes
-- SHA-256　`d65c18248c3aa83438029db822c5e91312346812a21ab7fd874f56fdfdb5dd34`
+- 파일명　`Super_Hero_Sakusen_Korean_0.9v_Dialogue_Patch.zip`
+- 크기　77,973,943 bytes
+- SHA-256　`b60f3937c572ecb795c734f10f2d33cd3ba712ae3bcf6fe407c5d488cb5387b7`
 
 ## 페이지 갱신
 
